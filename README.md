@@ -4,13 +4,9 @@
 
 메이플스토리 플레이 활동을 자동 기록·분석하는 Windows 데스크톱 애플리케이션입니다.
 
-## 다운로드
+## 개발 잠정 중단 안내
 
-[설치파일 및 업데이트](https://github.com/HJH413/Mchrive-Releases/releases)
-
-최신 공개 설치 버전은 **2.6.20**입니다. [다운로드](https://github.com/HJH413/Mchrive-Releases/releases/latest)에서 설치 EXE를 받아 실행하세요.
-
-릴리스가 게시되면 사용자는 `Mchrive-Setup-<버전>-x64.exe`를 내려받아 설치하면 됩니다. 함께 첨부되는 `update.json`과 `SHA256SUMS.txt`는 앱의 업데이트 및 파일 검증용입니다.
+메카이브 Windows 앱 개발을 잠정 중단하여 설치파일 배포를 중단합니다. 이미 설치하신 분은 업데이트 없이 현재 버전을 계속 사용하실 수 있습니다.
 
 ## 주요 기능
 
